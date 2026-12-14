@@ -5,7 +5,7 @@
   "characters": [
     {
       "id": "claire",
-      "pack": "characters/claire/pack.json"
+      "pack": "pack.json"
     }
   ]
 }
