@@ -1,0 +1,102 @@
+{
+  "schema": 1,
+  "id": "claire",
+  "creator": {
+    "name": "Community Contributor",
+    "url": "https://github.com/Misakago/langcore-live2d-studio"
+  },
+  "order": 100,
+  "accent": "#E11D48",
+  "assetBase": ".",
+  "rig": "rig.json",
+  "avatar": {
+    "candidates": ["avatar.png", "parts/04_face_base.png"],
+    "badgeStyle": "portrait"
+  },
+  "render": {
+    "bangsShadow": {
+      "alpha": 0.16,
+      "offsetY": 8.0
+    },
+    "collarTop": 0.28,
+    "lashBend": true,
+    "eyeGaze": {
+      "irisX": 8.0,
+      "irisUpY": 3.5,
+      "irisDownY": 5.5,
+      "pupilX": 8.0,
+      "pupilUpY": 3.5,
+      "pupilDownY": 5.5,
+      "highlightMainX": 8.5,
+      "highlightMainY": 4.5,
+      "highlightSubX": 7.5,
+      "highlightSubY": 4.0
+    }
+  },
+  "props": [
+    {
+      "id": "prop_nurse_cap",
+      "icon": "💉",
+      "attach": "head",
+      "label": {
+        "zh-CN": "护士帽",
+        "zh-TW": "護士帽",
+        "en": "Nurse Cap",
+        "ja": "ナースキャップ",
+        "ko": "간호사 모자"
+      },
+      "keywords": "护士帽 红色十字 医疗 nurse cap medical"
+    },
+    {
+      "id": "prop_waist_medkit",
+      "icon": "🧰",
+      "attach": "hand_R",
+      "label": {
+        "zh-CN": "急救药剂盒",
+        "zh-TW": "急救藥劑盒",
+        "en": "Emergency Medkit",
+        "ja": "救急キット",
+        "ko": "구급 키트"
+      },
+      "keywords": "医疗包 药剂 试管 medkit pouch"
+    }
+  ],
+  "license": "CC-BY-NC-ND-4.0",
+  "i18n": {
+    "zh-CN": {
+      "name": "克莱尔",
+      "studioTitle": "克莱尔 Studio",
+      "tagline": "白发红瞳 · 战地救护女仆",
+      "featureHint": "银白长发与急救装备随动作柔顺摆动",
+      "keywords": "克莱尔 claire 战地女仆 护士女仆 白发 红瞳 救护"
+    },
+    "zh-TW": {
+      "name": "克萊爾",
+      "studioTitle": "克萊爾 Studio",
+      "tagline": "白髮紅瞳 · 戰地救護女僕",
+      "featureHint": "銀白長髮與急救裝備隨動作柔順擺動",
+      "keywords": "克萊爾 claire 戰地女僕 護士女僕 白髮 紅瞳 救護"
+    },
+    "en": {
+      "name": "Claire",
+      "studioTitle": "Claire Studio",
+      "tagline": "Silver Hair & Crimson Eyes · Combat Medic Maid",
+      "featureHint": "Flowing silver twin locks and utility belt react to movement",
+      "keywords": "claire medic maid nurse silver hair red eyes combat"
+    },
+    "ja": {
+      "name": "クレア",
+      "studioTitle": "クレア Studio",
+      "tagline": "白髪赤瞳 · 戦場メディックメイド",
+      "featureHint": "さらさらの銀髪と救急装備が滑らかに揺れます",
+      "keywords": "クレア claire メイド ナース 白髪 赤目 戦地"
+    },
+    "ko": {
+      "name": "클레어",
+      "studioTitle": "클레어 Studio",
+      "tagline": "은발 적안 · 전장 의무 메이드",
+      "featureHint": "은빛 긴 머리와 구급 벨트가 동작에 맞춰 부드럽게 흔들립니다",
+      "keywords": "클레어 claire 의무 메이드 간호사 은발 적안"
+    }
+  }
+}

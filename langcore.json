@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "name": "Claire Live2D Character Package",
+  "version": "1.0.0",
+  "characters": [
+    {
+      "id": "claire",
+      "pack": "characters/claire/pack.json"
+    }
+  ]
+}

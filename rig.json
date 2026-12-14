@@ -1,0 +1,240 @@
+﻿{
+  "schema": 2,
+  "modelName": "claire-combat-medic-maid",
+  "version": "1.0.0",
+  "canvasWidth": 864,
+  "canvasHeight": 1152,
+  "headPivot": [430.0, 310.0],
+  "neckPivot": [430.0, 340.0],
+  "eyeLCenter": [463.0, 239.0],
+  "eyeRCenter": [396.0, 237.0],
+  "mouthCenter": [430.0, 280.0],
+  "bust": false,
+  "parts": [
+    {
+      "id": "00_background",
+      "src": "./characters/claire/parts/00_background.png",
+      "zIndex": 0,
+      "visible": true,
+      "opacity": 1,
+      "pivot": [432.0, 576.0],
+      "bounds": { "x": 0, "y": 0, "w": 864, "h": 1152 }
+    },
+    {
+      "id": "01_back_hair",
+      "src": "./characters/claire/parts/01_back_hair.png",
+      "zIndex": 5,
+      "visible": true,
+      "opacity": 1,
+      "pivot": [432.0, 576.0],
+      "bounds": { "x": 0, "y": 0, "w": 864, "h": 1152 }
+    },
+    {
+      "id": "02_body_inner",
+      "src": "./characters/claire/parts/02_body_inner.png",
+      "zIndex": 10,
+      "visible": true,
+      "opacity": 1,
+      "pivot": [432.0, 576.0],
+      "bounds": { "x": 0, "y": 0, "w": 864, "h": 1152 }
+    },
+    {
+      "id": "03_arm_R",
+      "src": "./characters/claire/parts/03_arm_R.png",
+      "zIndex": 15,
+      "visible": true,
+      "opacity": 1,
+      "pivot": [432.0, 576.0],
+      "bounds": { "x": 0, "y": 0, "w": 864, "h": 1152 }
+    },
+    {
+      "id": "03_arm_L",
+      "src": "./characters/claire/parts/03_arm_L.png",
+      "zIndex": 20,
+      "visible": true,
+      "opacity": 1,
+      "pivot": [432.0, 576.0],
+      "bounds": { "x": 0, "y": 0, "w": 864, "h": 1152 }
+    },
+    {
+      "id": "04_face_base",
+      "src": "./characters/claire/parts/04_face_base.png",
+      "zIndex": 25,
+      "visible": true,
+      "opacity": 1,
+      "pivot": [432.0, 576.0],
+      "bounds": { "x": 0, "y": 0, "w": 864, "h": 1152 }
+    },
+    {
+      "id": "06_eye_R_sclera",
+      "src": "./characters/claire/parts/06_eye_R_sclera.png",
+      "zIndex": 30,
+      "visible": true,
+      "opacity": 1,
+      "pivot": [432.0, 576.0],
+      "bounds": { "x": 0, "y": 0, "w": 864, "h": 1152 }
+    },
+    {
+      "id": "06_eye_L_sclera",
+      "src": "./characters/claire/parts/06_eye_L_sclera.png",
+      "zIndex": 35,
+      "visible": true,
+      "opacity": 1,
+      "pivot": [432.0, 576.0],
+      "bounds": { "x": 0, "y": 0, "w": 864, "h": 1152 }
+    },
+    {
+      "id": "07_eye_R_iris",
+      "src": "./characters/claire/parts/07_eye_R_iris.png",
+      "zIndex": 40,
+      "visible": true,
+      "opacity": 1,
+      "pivot": [432.0, 576.0],
+      "bounds": { "x": 0, "y": 0, "w": 864, "h": 1152 }
+    },
+    {
+      "id": "07_eye_L_iris",
+      "src": "./characters/claire/parts/07_eye_L_iris.png",
+      "zIndex": 45,
+      "visible": true,
+      "opacity": 1,
+      "pivot": [432.0, 576.0],
+      "bounds": { "x": 0, "y": 0, "w": 864, "h": 1152 }
+    },
+    {
+      "id": "08_eye_R_highlight_main",
+      "src": "./characters/claire/parts/08_eye_R_highlight_main.png",
+      "zIndex": 50,
+      "visible": true,
+      "opacity": 1,
+      "pivot": [432.0, 576.0],
+      "bounds": { "x": 0, "y": 0, "w": 864, "h": 1152 }
+    },
+    {
+      "id": "08_eye_L_highlight_main",
+      "src": "./characters/claire/parts/08_eye_L_highlight_main.png",
+      "zIndex": 55,
+      "visible": true,
+      "opacity": 1,
+      "pivot": [432.0, 576.0],
+      "bounds": { "x": 0, "y": 0, "w": 864, "h": 1152 }
+    },
+    {
+      "id": "10_eye_R_lashes_upper",
+      "src": "./characters/claire/parts/10_eye_R_lashes_upper.png",
+      "zIndex": 60,
+      "visible": true,
+      "opacity": 1,
+      "pivot": [432.0, 576.0],
+      "bounds": { "x": 0, "y": 0, "w": 864, "h": 1152 }
+    },
+    {
+      "id": "10_eye_L_lashes_upper",
+      "src": "./characters/claire/parts/10_eye_L_lashes_upper.png",
+      "zIndex": 65,
+      "visible": true,
+      "opacity": 1,
+      "pivot": [432.0, 576.0],
+      "bounds": { "x": 0, "y": 0, "w": 864, "h": 1152 }
+    },
+    {
+      "id": "eye_R_closed",
+      "src": "./characters/claire/parts/eye_R_closed.png",
+      "zIndex": 70,
+      "visible": false,
+      "opacity": 1,
+      "pivot": [432.0, 576.0],
+      "bounds": { "x": 0, "y": 0, "w": 864, "h": 1152 }
+    },
+    {
+      "id": "eye_L_closed",
+      "src": "./characters/claire/parts/eye_L_closed.png",
+      "zIndex": 75,
+      "visible": false,
+      "opacity": 1,
+      "pivot": [432.0, 576.0],
+      "bounds": { "x": 0, "y": 0, "w": 864, "h": 1152 }
+    },
+    {
+      "id": "05_nose",
+      "src": "./characters/claire/parts/05_nose.png",
+      "zIndex": 80,
+      "visible": true,
+      "opacity": 1,
+      "pivot": [432.0, 576.0],
+      "bounds": { "x": 0, "y": 0, "w": 864, "h": 1152 }
+    },
+    {
+      "id": "05_mouth_closed",
+      "src": "./characters/claire/parts/05_mouth_closed.png",
+      "zIndex": 85,
+      "visible": true,
+      "opacity": 1,
+      "pivot": [432.0, 576.0],
+      "bounds": { "x": 0, "y": 0, "w": 864, "h": 1152 }
+    },
+    {
+      "id": "05_mouth_open",
+      "src": "./characters/claire/parts/05_mouth_open.png",
+      "zIndex": 90,
+      "visible": false,
+      "opacity": 1,
+      "pivot": [432.0, 576.0],
+      "bounds": { "x": 0, "y": 0, "w": 864, "h": 1152 }
+    },
+    {
+      "id": "11_brow_R",
+      "src": "./characters/claire/parts/11_brow_R.png",
+      "zIndex": 95,
+      "visible": true,
+      "opacity": 1,
+      "pivot": [432.0, 576.0],
+      "bounds": { "x": 0, "y": 0, "w": 864, "h": 1152 }
+    },
+    {
+      "id": "11_brow_L",
+      "src": "./characters/claire/parts/11_brow_L.png",
+      "zIndex": 100,
+      "visible": true,
+      "opacity": 1,
+      "pivot": [432.0, 576.0],
+      "bounds": { "x": 0, "y": 0, "w": 864, "h": 1152 }
+    },
+    {
+      "id": "12_hair_side_R",
+      "src": "./characters/claire/parts/12_hair_side_R.png",
+      "zIndex": 105,
+      "visible": true,
+      "opacity": 1,
+      "pivot": [432.0, 576.0],
+      "bounds": { "x": 0, "y": 0, "w": 864, "h": 1152 }
+    },
+    {
+      "id": "13_hair_side_L",
+      "src": "./characters/claire/parts/13_hair_side_L.png",
+      "zIndex": 110,
+      "visible": true,
+      "opacity": 1,
+      "pivot": [432.0, 576.0],
+      "bounds": { "x": 0, "y": 0, "w": 864, "h": 1152 }
+    },
+    {
+      "id": "14_hair_bangs",
+      "src": "./characters/claire/parts/14_hair_bangs.png",
+      "zIndex": 115,
+      "visible": true,
+      "opacity": 1,
+      "pivot": [432.0, 576.0],
+      "bounds": { "x": 0, "y": 0, "w": 864, "h": 1152 }
+    },
+    {
+      "id": "15_headwear",
+      "src": "./characters/claire/parts/15_headwear.png",
+      "zIndex": 120,
+      "visible": true,
+      "opacity": 1,
+      "pivot": [432.0, 576.0],
+      "bounds": { "x": 0, "y": 0, "w": 864, "h": 1152 }
+    }
+  ]
+}
